@@ -8,7 +8,7 @@ The software half of a Digital Systems project that ran a **variational autoenco
 | [`vae_scratch.ipynb`](vae_scratch.ipynb) | The same forward pass written with plain Python lists (no NumPy, no PyTorch) — dot products, ReLU and reparameterized sampling — as a step-by-step reference for the hardware design |
 | `finalproject.zip`, `raw.zip` | Project files and exported weights |
 
-The Verilog implementation lives in a separate repository, DigitalSystemsVAE (currently private). Testbench notes: [project page on Notion](https://pranavjoshiiitgn.notion.site/Digital-Systems-Project-dc1164969b4342769945748a24a9ef5e?pvs=4). Write-up: [VAE on FPGA](https://shreyansjain04.github.io/projects/fpga-vae/).
+The SystemVerilog implementation lives in [DigitalSystemsVAE](https://github.com/ShreyansJain04/DigitalSystemsVAE). Testbench notes: [project page on Notion](https://pranavjoshiiitgn.notion.site/Digital-Systems-Project-dc1164969b4342769945748a24a9ef5e?pvs=4). Write-up: [VAE on FPGA](https://shreyansjain04.github.io/projects/fpga-vae/).
 
 ---
 
